@@ -22,5 +22,6 @@ jobs:
   Test_api:
     runs-on: ubuntu-slim
     steps:
+      - use: actions/checkout@v4
       - name: "Test api"
         run: node test.js
