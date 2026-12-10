@@ -1,0 +1,19 @@
+#push main 
+#lanser les test
+#build
+#push sur docker hub
+#
+
+
+
+
+on:
+  push:
+    branches: ['main']
+
+jobs:
+  build:
+    runs-on: ubuntu-slim
+    steps:
+      - name: Exemple
+        run: echo "My CI "
