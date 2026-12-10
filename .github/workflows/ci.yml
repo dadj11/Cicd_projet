@@ -19,3 +19,8 @@ jobs:
         run: echo "My CI "
       - name: show ip
         run: ip a
+  Test_api:
+    runs-on: ubuntu-slim
+    steps:
+      - name: "Test api"
+        run: node test.js
