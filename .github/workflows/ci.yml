@@ -12,7 +12,7 @@ on:
     branches: ['main']
 
 jobs:
-  build:
+  Exemple_job:
     runs-on: ubuntu-slim
     steps:
       - name: Exemple
