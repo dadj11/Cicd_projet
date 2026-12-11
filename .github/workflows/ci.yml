@@ -25,3 +25,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: "Test api"
         run: node test.js
+  Build_docker_image:
+    runs-on: ubuntu-slim
+    steps:
+      - uses: actions/checkout@v4
+      - name: verifier la validité du dockerfile
+        run: docker build --check .
+      - name: construire l'image docker
+        run: docker build -t api:v1 .
